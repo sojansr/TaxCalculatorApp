@@ -1,0 +1,12 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/TaxCalculatorApp/.vs
+/TaxCalculatorApp/TaxCalculatorApp.Api/bin/Debug/net8.0
+/TaxCalculatorApp/TaxCalculatorApp.Api/obj
+/TaxCalculatorApp/TaxCalculatorApp.Domain/bin/Debug/net8.0
+/TaxCalculatorApp/TaxCalculatorApp.Domain/obj
+/TaxCalculatorApp/TaxCalculatorApp.Services/bin/Debug/net8.0
+/TaxCalculatorApp/TaxCalculatorApp.Services/obj

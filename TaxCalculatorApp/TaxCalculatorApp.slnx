@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TaxCalculatorApp.Api/TaxCalculatorApp.Api.csproj" />
+  <Project Path="TaxCalculatorApp.Domain/TaxCalculatorApp.Domain.csproj" />
+  <Project Path="TaxCalculatorApp.Services/TaxCalculatorApp.Services.csproj" />
+</Solution>
